@@ -16,4 +16,4 @@
 | 14 | As a User, I want to add comments to an event, and perform the rest of CRUD operations on them.|
 | 15 | As an Administrator, I want to view on the dashboard information about the status of the server. |
 | 16 | As an Administrator, I want a dashboard with info about system and statistics. |
-| 18 | As a User, I want to add/remove reactions to an event (like/dislike). |
+| 17 | As a User, I want to add/remove reactions to an event (like/dislike). |
