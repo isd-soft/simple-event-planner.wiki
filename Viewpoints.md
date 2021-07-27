@@ -1,4 +1,3 @@
-# Viewpoints
 ## Functional viewpoint
 _*add something here_
 ## Informational viewpoint
