@@ -1,3 +1,7 @@
-# Welcome to the simple event planner wiki!
+# Welcome to the Simple Event Planner wiki!
 
+***
+
+## Content
+1. Introduction.
 
