@@ -3,6 +3,7 @@
 ## Content
 1. Introduction.
 2. Technical info
+3. [Viewpoints](https://github.com/isd-soft/simple-event-planner/wiki/Viewpoints)
 
 ***
 ## Introduction
