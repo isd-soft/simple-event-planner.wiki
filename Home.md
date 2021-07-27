@@ -8,6 +8,7 @@
 5. [About Users](https://github.com/isd-soft/simple-event-planner/wiki/About-Users)
 6. [Functional Requirements](https://github.com/isd-soft/simple-event-planner/wiki/Functional-Requirements)
 7. [Non Functional Requirements](https://github.com/isd-soft/simple-event-planner/wiki/Non-Functional-Requirements)
+8. [Google Calendar Api Integration](https://github.com/isd-soft/simple-event-planner/wiki/Google-Calendar-Api-Integration)
 
 ***
 ## Introduction
