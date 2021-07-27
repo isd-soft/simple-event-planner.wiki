@@ -11,8 +11,8 @@ The Event in SEP is an entity that represents an arrangement which takes place i
 9. Attachments.
 
 Moreover, any User can leave comments under every existing event and rate it by leaving a like or dislike.
-Admin can approve or decline event. Once event is approved, it goes to Google Calendar.
+[Admin](https://github.com/isd-soft/simple-event-planner/wiki/About-Users) can approve or decline event. Once event is approved, it goes to Google Calendar.
 
-Every User can create, edit, and delete his events. Admin can browse all events. 
+Every [User](https://github.com/isd-soft/simple-event-planner/wiki/About-Users) can create, edit, and delete his events. [Admin](https://github.com/isd-soft/simple-event-planner/wiki/About-Users) can browse all events. 
 
 All information is kept in local database.
