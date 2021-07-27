@@ -1,1 +1,0 @@
-_*this page should contain a description of how the SEP authentication system works_
