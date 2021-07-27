@@ -1,5 +1,4 @@
 ## User
-
 The User is a person who is logged in the SEP. According to Functional Requirements of the project, the User has following data:
 
 1. Email.
