@@ -14,3 +14,5 @@ Moreover, any User can leave comments under every existing event and rate it by 
 Admin can approve or decline event. Once event is approved, it goes to Google Calendar.
 
 Every User can create, edit, and delete his events. Admin can browse all events. 
+
+All information is kept in local database.
