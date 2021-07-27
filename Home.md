@@ -1,13 +1,13 @@
 # Welcome to the Simple Event Planner wiki!
 
 ## Content
-1. Introduction.
-2. Technical info.
-3. [Viewpoints](https://github.com/isd-soft/simple-event-planner/wiki/Viewpoints).
-4. [About Events](https://github.com/isd-soft/simple-event-planner/wiki/About-Events).
-5. [About Users](https://github.com/isd-soft/simple-event-planner/wiki/About-Users).
-6. [Functional Requirements](https://github.com/isd-soft/simple-event-planner/wiki/Functional-Requirements).
-7. [Non Functional Requirements](https://github.com/isd-soft/simple-event-planner/wiki/Non-Functional-Requirements).
+1. Introduction
+2. Technical info
+3. [Viewpoints](https://github.com/isd-soft/simple-event-planner/wiki/Viewpoints)
+4. [About Events](https://github.com/isd-soft/simple-event-planner/wiki/About-Events)
+5. [About Users](https://github.com/isd-soft/simple-event-planner/wiki/About-Users)
+6. [Functional Requirements](https://github.com/isd-soft/simple-event-planner/wiki/Functional-Requirements)
+7. [Non Functional Requirements](https://github.com/isd-soft/simple-event-planner/wiki/Non-Functional-Requirements)
 
 ***
 ## Introduction
