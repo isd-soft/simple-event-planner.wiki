@@ -10,4 +10,4 @@ Simple Event Planner is an application that aims to create a platform that would
 
 ***
 ## Technical info
-From a technical point of view, the application will represent a distributed system, based on Client-Server pattern. The Server side will share resources and services that a large number of distributed Clients wish to access. Clients initiate interactions with server, invoking services as needed from the server and waiting for the result of those requested. The communication between these two components will be ensured by a REST API. The data the application will work with has to be stored into a database
+From a technical point of view, the application will represent a distributed system, based on Client-Server pattern. The Server side will share resources and services that a large number of distributed Clients wish to access. Clients initiate interactions with server, invoking services as needed from the server and waiting for the result of those requested. The communication between these two components will be ensured by a REST API. The data the application will work with has to be stored into a database.
