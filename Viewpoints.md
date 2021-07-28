@@ -2,4 +2,4 @@
 _*add something here_
 ## Informational viewpoint
 ### 1. Database architecture
-_*add something here_
+![](https://cdn.discordapp.com/attachments/864410115640918016/869905349518446602/Database_architecture.png)
