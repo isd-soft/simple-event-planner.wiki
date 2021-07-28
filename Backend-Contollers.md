@@ -44,3 +44,4 @@
 | --- | --- | --- | --- | --- | 
 | StatisticsService | StatisticsController | /statistics | GET | Get server statistics |
 
+NOTE: For more complete information, please visit [https://simple-event-planner.herokuapp.com/swagger-ui.html](https://simple-event-planner.herokuapp.com/swagger-ui.html)
