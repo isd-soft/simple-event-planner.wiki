@@ -1,4 +1,5 @@
 ## Functional viewpoint
+Back-end functional viewpoint.
 ![](https://cdn.discordapp.com/attachments/652119310713618451/870293172952137768/Uml_Component_1.jpg)
 ## Informational viewpoint
 ### Database architecture
