@@ -9,7 +9,7 @@
 6. [Functional Requirements](https://github.com/isd-soft/simple-event-planner/wiki/Functional-Requirements)
 7. [Non Functional Requirements](https://github.com/isd-soft/simple-event-planner/wiki/Non-Functional-Requirements)
 8. [Google Calendar Api Integration](https://github.com/isd-soft/simple-event-planner/wiki/Google-Calendar-Api-Integration)
-9. [Backend Contollers](https://github.com/isd-soft/simple-event-planner/wiki/Backend-Contollers)
+9. [Backend Controllers](https://github.com/isd-soft/simple-event-planner/wiki/Backend-Contollers)
 
 ***
 ## Introduction
